@@ -724,9 +724,9 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 - [x] 🟠 Sistemas operacionais Windows.
 - [x] 🔥 Sistemas operacionais Linux.
 - [ ] 🟠 Administração básica.
-- [ ] 🟠 Gerenciamento de processos.
-- [ ] 🟠 Gerenciamento de memória.
-- [ ] 🟠 Gerenciamento de sistemas de arquivos.
+- [x] 🟠 Gerenciamento de processos.
+- [x] 🟠 Gerenciamento de memória.
+- [x] 🟠 Gerenciamento de sistemas de arquivos.
 
 ### Shell e automação
 
@@ -736,8 +736,8 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 
 ### Diretórios
 
-- [ ] 🟠 Active Directory.
-- [ ] 🟠 LDAP.
+- [x] 🟠 Active Directory.
+- [x] 🟠 LDAP.
 
 ### Virtualização e containers
 
