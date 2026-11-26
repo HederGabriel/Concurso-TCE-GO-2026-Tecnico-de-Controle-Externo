@@ -519,9 +519,9 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 
 ### Objetos de banco
 
-- [ ] 🟠 Procedures.
-- [ ] 🟠 Triggers.
-- [ ] 🟠 Views.
+- [x] 🟠 Procedures.
+- [x] 🟠 Triggers.
+- [x] 🟠 Views.
 
 ### Bancos relacionais
 
