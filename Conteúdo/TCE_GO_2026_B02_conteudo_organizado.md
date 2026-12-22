@@ -156,9 +156,7 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 
 ### Conteúdo consolidado
 
-- [ ] 🟡 Constituição da República Federativa do Brasil de 1988: Administração Pública.
-- [ ] 🟠 Constituição da República Federativa do Brasil de 1988: controle interno e controle externo.
-- [ ] 🟠 Constituição do Estado de Goiás: disposições relativas ao Tribunal de Contas do Estado de Goiás.
+- [x] 🟡 Constituição da República Federativa do Brasil de 1988: Administração Pública.
 - [x] 🟡 Constituição da República Federativa do Brasil de 1988: fiscalização contábil, financeira, orçamentária, operacional e patrimonial.
 - [ ] 🟠 Lei Orgânica do Tribunal de Contas do Estado de Goiás (Lei Estadual nº 16.168, de 11/12/2007). <!-- Uma Parte -->
 - [ ] 🟠 Regimento Interno do Tribunal de Contas do Estado de Goiás (Resolução nº 22, de 04/09/2008, e alterações posteriores).
