@@ -848,9 +848,9 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 
 ### LGPD aplicada à tecnologia
 
-- [ ] 🔥 Aplicação técnica da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018) no desenvolvimento e na operação de sistemas.
 - [ ] 🔥 Privacy by design.
 - [ ] 🔥 Privacy by default.
+- [x] 🔥 Aplicação técnica da Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018) no desenvolvimento e na operação de sistemas.
 - [ ] 🔥 Minimização de dados.
 - [ ] 🔥 Anonimização.
 - [ ] 🔥 Pseudonimização.
