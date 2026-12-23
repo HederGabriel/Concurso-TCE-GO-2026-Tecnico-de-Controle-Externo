@@ -235,7 +235,7 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 - [ ] 🟠 Padrões arquiteturais.
 - [ ] 🔥 Arquitetura em camadas.
 - [ ] 🟠 Arquitetura orientada a serviços (SOA).
-- [ ] 🔥 Microsserviços.
+- [x] 🔥 Microsserviços.
 - [ ] 🟠 Arquitetura orientada a eventos.
 - [ ] 🔥 Princípios SOLID.
 - [ ] 🟠 DRY.
