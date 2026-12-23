@@ -852,8 +852,8 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 - [x] 🔥 Privacy by design.
 - [x] 🔥 Privacy by default.
 - [ ] 🔥 Minimização de dados.
-- [ ] 🔥 Anonimização.
-- [ ] 🔥 Pseudonimização.
+- [x] 🔥 Anonimização.
+- [x] 🔥 Pseudonimização.
 
 ### Marco Civil da Internet
 
