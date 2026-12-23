@@ -237,7 +237,7 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 - [ ] 🟠 Arquitetura orientada a serviços (SOA).
 - [x] 🔥 Microsserviços.
 - [ ] 🟠 Arquitetura orientada a eventos.
-- [ ] 🔥 Princípios SOLID.
+- [x] 🔥 Princípios SOLID.
 - [ ] 🟠 DRY.
 - [ ] 🟠 KISS.
 - [ ] 🟠 YAGNI.
