@@ -241,7 +241,7 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 - [ ] 🟠 DRY.
 - [ ] 🟠 KISS.
 - [ ] 🟠 YAGNI.
-- [ ] 🔥 Coesão e acoplamento.
+- [x] 🔥 Coesão e acoplamento.
 
 ### Modelagem
 
