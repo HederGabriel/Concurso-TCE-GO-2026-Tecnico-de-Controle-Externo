@@ -293,7 +293,7 @@ Use os emojis ao lado de cada conteúdo para decidir a ordem de estudo. O `[ ]` 
 
 - [ ] 🔥 Algoritmos.
 - [x] 🔥 Lógica de programação.
-- [ ] 🔥 Estruturas de dados.
+- [x] 🔥 Estruturas de dados.
 - [x] 🔥 Programação orientada a objetos.
 - [ ] 🟠 Programação funcional.
 
